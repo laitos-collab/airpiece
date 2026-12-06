@@ -1,0 +1,6 @@
+{
+  "category": "smart-home",
+  "short_description": "Estimates the humidity inside your home from the weather outside, and warns of condensation on the windows.",
+  "description": "Air de la piece estimates the relative humidity inside your home from the outdoor weather, without a sensor: cold outdoor air warmed up indoors gets drier, and the moisture you make at home (cooking, showers, plants) adds to it. It shows whether the air is too dry, comfortable or too humid, and how close your windows are to fogging up, given their glazing.\n\n- **Turn the wheel** to try another indoor temperature.\n- **Press the wheel** to refresh.\n\nSet your place, indoor temperature, how much moisture is made indoors and your windows in the settings. Weather from Open-Meteo, no account or key; an Internet connection is needed. It is an estimate, useful in winter to know when to air out or run a humidifier.",
+  "changelog": "First release: indoor humidity estimate from outdoor weather, comfort level and condensation risk."
+}

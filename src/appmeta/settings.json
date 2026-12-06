@@ -1,0 +1,52 @@
+{
+  "format_version": 1,
+  "version": 1,
+  "fields": {
+    "city": {
+      "type": "string",
+      "label": "Place name (shown on the back)",
+      "default": "Quebec",
+      "max_length": 24
+    },
+    "latitude": {
+      "type": "string",
+      "label": "Latitude",
+      "default": "46.8139",
+      "max_length": 12
+    },
+    "longitude": {
+      "type": "string",
+      "label": "Longitude",
+      "default": "-71.2080",
+      "max_length": 12
+    },
+    "indoor": {
+      "type": "integer",
+      "label": "Indoor temperature (C)",
+      "default": 21,
+      "min": 15,
+      "max": 28
+    },
+    "moisture": {
+      "type": "enum",
+      "label": "Moisture made indoors",
+      "default": "normal",
+      "options": [
+        { "value": "none", "label": "None (outdoor air only)" },
+        { "value": "low", "label": "Low (1 person, well aired)" },
+        { "value": "normal", "label": "Normal (family, cooking)" },
+        { "value": "high", "label": "High (plants, laundry drying)" }
+      ]
+    },
+    "windows": {
+      "type": "enum",
+      "label": "Windows",
+      "default": "double",
+      "options": [
+        { "value": "single", "label": "Single glazing" },
+        { "value": "double", "label": "Double glazing" },
+        { "value": "triple", "label": "Triple glazing" }
+      ]
+    }
+  }
+}

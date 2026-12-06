@@ -1,0 +1,9 @@
+{
+  "format_version": 1,
+  "id": "io.github.laitos-collab.airpiece",
+  "name": "Air de la piece",
+  "version": "0.1.0",
+  "api_version": "27.12.0",
+  "description": "Estimates the humidity inside your home from the weather outside, and warns of condensation on the windows.",
+  "author": "laitos-collab"
+}
